@@ -9,7 +9,7 @@
 2. установить apache2, mysql-server, mysql-client, phpmyadmin, php5.5
 3. настроить phpmyadmin для apache и php
 4. в папке проекта инициализировать пустой репозиторий ($git init)
-5. выкачать свежую версию проекта с гитхаба($git pull https://github.com/Reverai/vit.git)
+5. выкачать свежую версию проекта с гитхаба($https://github.com/FilippAlimov/muxa)
 6. перезагрузите Apache2
 # Описание api
 1. регистрация - post запрос вида {username: str, password1:str, password2:str} save_user.php
